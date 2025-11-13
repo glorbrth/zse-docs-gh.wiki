@@ -1,4 +1,3 @@
-Autor
 [4tp] [Jan] [G]
 
  - E-mail: [imie].[nazwisko]@zsegw.pl
