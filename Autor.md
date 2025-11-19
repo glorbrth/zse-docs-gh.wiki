@@ -1,6 +1,6 @@
-[4tp] [Jan] [G]
+4tp Jan G
 
- - E-mail: [imie].[nazwisko]@zsegw.pl
+ - E-mail: [mail]@zsegw.pl
  - Phone: 789-456-123
  - School: ZSE, room 201, 2-floor
  - Link RtD: [wstaw_URL_do_dokumentacji_RtD]
