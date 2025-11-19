@@ -9,4 +9,4 @@ To narzędzie jest dostępne do pobrania jako PHParchiwum `pip` przez społeczno
 `./phpDocumentator -d katalogKlas mojaDokumentacja`
 ### Wynik
 
-Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
+<img width="2559" height="500" alt="image" src="https://github.com/user-attachments/assets/19f57920-60b4-43bb-bc8f-c5ec5dfe7fe2" />
