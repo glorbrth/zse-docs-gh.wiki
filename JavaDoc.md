@@ -13,4 +13,4 @@ To narzędzie jest dostarczane wraz z JDK przez firmę Oracle
 
 ### Wynik
 
-<img width="2559" height="1439" alt="image" src="https://github.com/user-attachments/assets/56733f4a-4c1d-4b10-9c42-06f72d80f4ea" />
+<img width="2559" height="500" alt="image" src="https://github.com/user-attachments/assets/56733f4a-4c1d-4b10-9c42-06f72d80f4ea" />
