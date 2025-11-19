@@ -18,4 +18,4 @@ To narzędzie jest dostępne jako moduł do instalacji z managera pakietów `pip
 `sphinx-build -b html katalogKlas mojaDokumentacja`
 ### Wynik
 
-Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
+<img width="2559" height="500" alt="image" src="https://github.com/user-attachments/assets/f46547fc-3722-49f5-923f-d32bb005b890" />
