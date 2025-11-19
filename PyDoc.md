@@ -24,4 +24,4 @@ Gdy moduł nie jest rozpoznawalny jako aplikacja dostępna w systemie:
 `python3 -m pydoc -w MojModul/MojaKlasa`
 ### Wynik
 
-Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
+<img width="2559" height="500" alt="image" src="https://github.com/user-attachments/assets/60edff07-79c6-4879-9c32-1592934dd760" />
