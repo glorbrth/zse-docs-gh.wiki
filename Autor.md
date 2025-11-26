@@ -1,6 +1,4 @@
-4tp Jan G
+Jan 4tp nr 11
 
- - E-mail: [mail]@zsegw.pl
- - Phone: 789-456-123
  - School: ZSE, room 201, 2-floor
- - Link RtD: [wstaw_URL_do_dokumentacji_RtD]
+ - Link RtD: https://zse-4tp11-rtd.readthedocs.io/
